@@ -21,6 +21,8 @@ A curated list of AI writing tools, platforms, and resources. This repository ai
 
 *Tools that help with the writing process*
 
+- [AI Writing Compare](https://aiwritingcompare.com) - Compare AI writing assistants side-by-side including ChatGPT, Claude, Jasper, Copy.ai, and 50+ other writing tools with detailed feature comparisons, pricing, and user reviews
+
 ## Content Generation Tools
 
 *AI-powered content creation platforms*
