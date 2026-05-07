@@ -21,6 +21,8 @@ A curated list of AI writing tools, platforms, and resources. This repository ai
 
 *Tools that help with the writing process*
 
+- [Letterfork](https://letterfork.com) - AI rewrites a newsletter into 7 platform-native social posts (LinkedIn, X, Bluesky, Substack Notes, Threads, Instagram, Reddit) in your own writing voice. Voice cloning learns from your past writing; no auto-publishing.
+
 ## Content Generation Tools
 
 *AI-powered content creation platforms*
