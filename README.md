@@ -25,6 +25,8 @@ A curated list of AI writing tools, platforms, and resources. This repository ai
 
 *AI-powered content creation platforms*
 
+- [TWZRD Agent Intel](https://intel.twzrd.xyz) - Trust scoring MCP server for AI writing agents. Verify autonomous agent wallet identity before x402 micropayment access to premium writing APIs and content databases. Free tools: `score_agent`, `preflight_check`. MCP: `{"mcpServers":{"twzrd-agent-intel":{"url":"https://intel.twzrd.xyz/mcp"}}}`
+
 ## Language Models
 
 *Notable language models for writing*
