@@ -25,6 +25,8 @@ A curated list of AI writing tools, platforms, and resources. This repository ai
 
 *AI-powered content creation platforms*
 
+- [CreatorSkills](https://creatorskills.co) - Marketplace of 30+ downloadable AI skills for content creators covering YouTube scripting, sponsorship analysis, and audience growth. Works with Claude and ChatGPT.
+
 ## Language Models
 
 *Notable language models for writing*
