@@ -21,6 +21,8 @@ A curated list of AI writing tools, platforms, and resources. This repository ai
 
 *Tools that help with the writing process*
 
+- [Humanize-Text](https://github.com/lynote-ai/humanize-text) - Open-source AI text humanizer with a multilingual rewriting pipeline and reproducible examples.
+
 ## Content Generation Tools
 
 *AI-powered content creation platforms*
@@ -32,6 +34,8 @@ A curated list of AI writing tools, platforms, and resources. This repository ai
 ## Writing Enhancement Tools
 
 *Tools for improving writing quality*
+
+- [AI Text Detector](https://github.com/lynote-ai/ai-text-detector) - Explainable local AI-text risk analyzer with cautious scoring, caveats, and review-oriented output.
 
 ## Resources
 
