@@ -25,6 +25,8 @@ A curated list of AI writing tools, platforms, and resources. This repository ai
 
 *AI-powered content creation platforms*
 
+- [SupaWriter](https://supawriter.sevnday.com/) - End-to-end Chinese AI content engineering workspace with multi-source evidence verification, Style DNA humanization, 14-platform formatting, and GEO citation auditing.
+
 ## Language Models
 
 *Notable language models for writing*
